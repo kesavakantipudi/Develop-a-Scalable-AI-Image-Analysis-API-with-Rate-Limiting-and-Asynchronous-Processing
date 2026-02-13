@@ -636,6 +636,3 @@ $ curl http://localhost:8000/analysis-status/a1b2c3d4-e5f6-4a5b-8c7d-9e8f7a6b5c4
 }
 ```
 
----
-
-**Built with ❤️ for production-grade AI services**
